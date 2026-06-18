@@ -1,0 +1,1104 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "hermes-agent",
+  "elements": [
+    {
+      "type": "text",
+      "id": "title",
+      "x": 250,
+      "y": 10,
+      "width": 600,
+      "height": 35,
+      "text": "Afifudeen Excel Elite \u2014 Sales Page Wireframe",
+      "fontSize": 24,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "originalText": "Afifudeen Excel Elite \u2014 Sales Page Wireframe",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_0",
+      "x": 50,
+      "y": 55,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#fef2f2",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_0",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_0",
+      "x": 70,
+      "y": 65,
+      "width": 960,
+      "height": 25,
+      "text": "STICKY PROMO BAR \u2014 'Intake Julai dibuka. 20 slot je.'",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_0",
+      "originalText": "STICKY PROMO BAR \u2014 'Intake Julai dibuka. 20 slot je.'",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "cta_0",
+      "x": 910,
+      "y": 80,
+      "width": 120,
+      "height": 30,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#dbeafe",
+      "fillStyle": "solid",
+      "strokeColor": "#3b82f6",
+      "strokeWidth": 1.5,
+      "boundElements": [
+        {
+          "id": "tcta_0",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "tcta_0",
+      "x": 910,
+      "y": 83,
+      "width": 120,
+      "height": 20,
+      "text": "[CTA]",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "strokeColor": "#1e40af",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cta_0",
+      "originalText": "[CTA]",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_1",
+      "x": 50,
+      "y": 147,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#f8fafc",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_1",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_1",
+      "x": 70,
+      "y": 157,
+      "width": 960,
+      "height": 25,
+      "text": "NAV \u2014 Logo | Pakej | Testimoni | FAQ | [WhatsApp CTA]",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_1",
+      "originalText": "NAV \u2014 Logo | Pakej | Testimoni | FAQ | [WhatsApp CTA]",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "cta_1",
+      "x": 910,
+      "y": 172,
+      "width": 120,
+      "height": 30,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#dbeafe",
+      "fillStyle": "solid",
+      "strokeColor": "#3b82f6",
+      "strokeWidth": 1.5,
+      "boundElements": [
+        {
+          "id": "tcta_1",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "tcta_1",
+      "x": 910,
+      "y": 175,
+      "width": 120,
+      "height": 20,
+      "text": "[CTA]",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "strokeColor": "#1e40af",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cta_1",
+      "originalText": "[CTA]",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_2",
+      "x": 50,
+      "y": 239,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#e8f4fd",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_2",
+      "x": 70,
+      "y": 249,
+      "width": 960,
+      "height": 25,
+      "text": "HERO (2-col) \u2014 Headline + CTA [left] | Image [right]",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_2",
+      "originalText": "HERO (2-col) \u2014 Headline + CTA [left] | Image [right]",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "cta_2",
+      "x": 910,
+      "y": 264,
+      "width": 120,
+      "height": 30,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#dbeafe",
+      "fillStyle": "solid",
+      "strokeColor": "#3b82f6",
+      "strokeWidth": 1.5,
+      "boundElements": [
+        {
+          "id": "tcta_2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "tcta_2",
+      "x": 910,
+      "y": 267,
+      "width": 120,
+      "height": 20,
+      "text": "[CTA]",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "strokeColor": "#1e40af",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cta_2",
+      "originalText": "[CTA]",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_3",
+      "x": 50,
+      "y": 331,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#f0fdf4",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_3",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_3",
+      "x": 70,
+      "y": 341,
+      "width": 960,
+      "height": 25,
+      "text": "TRUST SIGNALS \u2014 119K Followers | Creator | Community",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_3",
+      "originalText": "TRUST SIGNALS \u2014 119K Followers | Creator | Community",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_4",
+      "x": 50,
+      "y": 423,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#fff7ed",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_4",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_4",
+      "x": 70,
+      "y": 433,
+      "width": 960,
+      "height": 25,
+      "text": "PAIN POINTS \u2014 6 'Pernah tak rasa...' cards (2-col grid)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_4",
+      "originalText": "PAIN POINTS \u2014 6 'Pernah tak rasa...' cards (2-col grid)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_5",
+      "x": 50,
+      "y": 515,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#f0fdf4",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_5",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_5",
+      "x": 70,
+      "y": 525,
+      "width": 960,
+      "height": 25,
+      "text": "ASPIRATION \u2014 3 'Bayangkan...' vision cards",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_5",
+      "originalText": "ASPIRATION \u2014 3 'Bayangkan...' vision cards",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_6",
+      "x": 50,
+      "y": 607,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#faf5ff",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_6",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_6",
+      "x": 70,
+      "y": 617,
+      "width": 960,
+      "height": 25,
+      "text": "SOCIAL PROOF \u2014 3 Testimonials + Stats bar",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_6",
+      "originalText": "SOCIAL PROOF \u2014 3 Testimonials + Stats bar",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "cta_6",
+      "x": 910,
+      "y": 632,
+      "width": 120,
+      "height": 30,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#dbeafe",
+      "fillStyle": "solid",
+      "strokeColor": "#3b82f6",
+      "strokeWidth": 1.5,
+      "boundElements": [
+        {
+          "id": "tcta_6",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "tcta_6",
+      "x": 910,
+      "y": 635,
+      "width": 120,
+      "height": 20,
+      "text": "[CTA]",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "strokeColor": "#1e40af",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cta_6",
+      "originalText": "[CTA]",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_7",
+      "x": 50,
+      "y": 699,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#fefce8",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_7",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_7",
+      "x": 70,
+      "y": 709,
+      "width": 960,
+      "height": 25,
+      "text": "PRICING TABLE \u2014 3-tier cards: RM19 | RM97 | RM399",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_7",
+      "originalText": "PRICING TABLE \u2014 3-tier cards: RM19 | RM97 | RM399",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "cta_7",
+      "x": 910,
+      "y": 724,
+      "width": 120,
+      "height": 30,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#dbeafe",
+      "fillStyle": "solid",
+      "strokeColor": "#3b82f6",
+      "strokeWidth": 1.5,
+      "boundElements": [
+        {
+          "id": "tcta_7",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "tcta_7",
+      "x": 910,
+      "y": 727,
+      "width": 120,
+      "height": 20,
+      "text": "[3 CTAs]",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "strokeColor": "#1e40af",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cta_7",
+      "originalText": "[3 CTAs]",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_8",
+      "x": 50,
+      "y": 791,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#fef2f2",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_8",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_8",
+      "x": 70,
+      "y": 801,
+      "width": 960,
+      "height": 25,
+      "text": "SCARCITY BADGE \u2014 'Intake Julai: 20 slot Elite sahaja'",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_8",
+      "originalText": "SCARCITY BADGE \u2014 'Intake Julai: 20 slot Elite sahaja'",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_9",
+      "x": 50,
+      "y": 883,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#f8fafc",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_9",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_9",
+      "x": 70,
+      "y": 893,
+      "width": 960,
+      "height": 25,
+      "text": "FAQ \u2014 Accordion, 7 questions",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_9",
+      "originalText": "FAQ \u2014 Accordion, 7 questions",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_10",
+      "x": 50,
+      "y": 975,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#e8f4fd",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_10",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_10",
+      "x": 70,
+      "y": 985,
+      "width": 960,
+      "height": 25,
+      "text": "FINAL CTA BANNER \u2014 Full-width, dark bg, primary CTA",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_10",
+      "originalText": "FINAL CTA BANNER \u2014 Full-width, dark bg, primary CTA",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "cta_10",
+      "x": 910,
+      "y": 1000,
+      "width": 120,
+      "height": 30,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#dbeafe",
+      "fillStyle": "solid",
+      "strokeColor": "#3b82f6",
+      "strokeWidth": 1.5,
+      "boundElements": [
+        {
+          "id": "tcta_10",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "tcta_10",
+      "x": 910,
+      "y": 1003,
+      "width": 120,
+      "height": 20,
+      "text": "[CTA]",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "strokeColor": "#1e40af",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cta_10",
+      "originalText": "[CTA]",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_11",
+      "x": 50,
+      "y": 1067,
+      "width": 1000,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#f1f5f9",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1,
+      "boundElements": [
+        {
+          "id": "t_11",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_11",
+      "x": 70,
+      "y": 1077,
+      "width": 960,
+      "height": 25,
+      "text": "FOOTER \u2014 Copyright, Social Links",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#334155",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "sec_11",
+      "originalText": "FOOTER \u2014 Copyright, Social Links",
+      "autoResize": true
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a0",
+      "x": 550,
+      "y": 133,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a1",
+      "x": 550,
+      "y": 225,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a2",
+      "x": 550,
+      "y": 317,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a3",
+      "x": 550,
+      "y": 409,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a4",
+      "x": 550,
+      "y": 501,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a5",
+      "x": 550,
+      "y": 593,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a6",
+      "x": 550,
+      "y": 685,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a7",
+      "x": 550,
+      "y": 777,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a8",
+      "x": 550,
+      "y": 869,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a9",
+      "x": 550,
+      "y": 961,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "id": "arr_a10",
+      "x": 550,
+      "y": 1053,
+      "width": 0,
+      "height": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed"
+    },
+    {
+      "type": "rectangle",
+      "id": "legbox_0",
+      "x": 70,
+      "y": 1179,
+      "width": 16,
+      "height": 16,
+      "backgroundColor": "#dbeafe",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1
+    },
+    {
+      "type": "text",
+      "id": "legtxt_0",
+      "x": 100,
+      "y": 1177,
+      "width": 400,
+      "height": 20,
+      "text": "[CTA] = Call-to-Action button present",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#475569",
+      "textAlign": "left",
+      "originalText": "[CTA] = Call-to-Action button present",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "legbox_1",
+      "x": 70,
+      "y": 1204,
+      "width": 16,
+      "height": 16,
+      "backgroundColor": "#3b82f6",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1
+    },
+    {
+      "type": "text",
+      "id": "legtxt_1",
+      "x": 100,
+      "y": 1202,
+      "width": 400,
+      "height": 20,
+      "text": "Blue = Primary conversion zone",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#475569",
+      "textAlign": "left",
+      "originalText": "Blue = Primary conversion zone",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "legbox_2",
+      "x": 70,
+      "y": 1229,
+      "width": 16,
+      "height": 16,
+      "backgroundColor": "#fefce8",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1
+    },
+    {
+      "type": "text",
+      "id": "legtxt_2",
+      "x": 100,
+      "y": 1227,
+      "width": 400,
+      "height": 20,
+      "text": "Yellow = Pricing (most important section)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#475569",
+      "textAlign": "left",
+      "originalText": "Yellow = Pricing (most important section)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "legbox_3",
+      "x": 70,
+      "y": 1254,
+      "width": 16,
+      "height": 16,
+      "backgroundColor": "#fef2f2",
+      "fillStyle": "solid",
+      "strokeColor": "#94a3b8",
+      "strokeWidth": 1
+    },
+    {
+      "type": "text",
+      "id": "legtxt_3",
+      "x": 100,
+      "y": 1252,
+      "width": 400,
+      "height": 20,
+      "text": "Red = Urgency/Scarcity",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#475569",
+      "textAlign": "left",
+      "originalText": "Red = Urgency/Scarcity",
+      "autoResize": true
+    },
+    {
+      "type": "text",
+      "id": "note_0",
+      "x": 70,
+      "y": 1309,
+      "width": 960,
+      "height": 20,
+      "text": "\ud83d\udcdd MOBILE: Sections stack single-column. Floating bottom nav (WhatsApp + Pakej + Top).",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "strokeColor": "#64748b",
+      "textAlign": "left",
+      "originalText": "\ud83d\udcdd MOBILE: Sections stack single-column. Floating bottom nav (WhatsApp + Pakej + Top).",
+      "autoResize": true
+    },
+    {
+      "type": "text",
+      "id": "note_1",
+      "x": 70,
+      "y": 1331,
+      "width": 960,
+      "height": 20,
+      "text": "\ud83d\udcdd CONVERSION: Minimum 8 CTAs across page. Graduated commitment: Pilih Pakej -> Info -> Beli.",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "strokeColor": "#64748b",
+      "textAlign": "left",
+      "originalText": "\ud83d\udcdd CONVERSION: Minimum 8 CTAs across page. Graduated commitment: Pilih Pakej -> Info -> Beli.",
+      "autoResize": true
+    },
+    {
+      "type": "text",
+      "id": "note_2",
+      "x": 70,
+      "y": 1353,
+      "width": 960,
+      "height": 20,
+      "text": "\ud83d\udcdd WA PRE-FILL: Every CTA carries context \u2014 e.g. 'Hi, nak tanya pasal Pakej Elite'",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "strokeColor": "#64748b",
+      "textAlign": "left",
+      "originalText": "\ud83d\udcdd WA PRE-FILL: Every CTA carries context \u2014 e.g. 'Hi, nak tanya pasal Pakej Elite'",
+      "autoResize": true
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff"
+  }
+}
