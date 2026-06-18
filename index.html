@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afifudeen Excel Elite Community | Belajar Excel, Upgrade Kerjaya</title>
+<meta name="description" content="Dari sifar hingga mahir Excel. 119K+ followers. 3 pakej dari RM19. Coaching group, live class, lifetime access. Sertai Intake Julai 2026.">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.7;color:#1A1C1E;background:#fff;-webkit-font-smoothing:antialiased}
+.container{max-width:800px;margin:0 auto;padding:0 32px}
+section{padding:80px 0}
+h1{font-size:clamp(32px,5vw,52px);font-weight:900;line-height:1.15}
+h2{font-size:clamp(26px,3.5vw,38px);font-weight:800;line-height:1.2}
+h3{font-size:clamp(20px,2.5vw,26px);font-weight:700}
+.section-title{text-align:center;margin-bottom:12px}
+.section-subtitle{text-align:center;color:#6B7280;max-width:600px;margin:0 auto 48px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:6px;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;border:none;min-width:160px;width:auto;letter-spacing:.04em;text-transform:uppercase;transition:all .25s cubic-bezier(.22,1,.36,1)}
+.btn-primary{background:#C2410C;color:#fff}
+.btn-primary:hover{background:#9A3A0A}
+.btn-outline{background:transparent;color:#1A1C1E;border:2px solid #1A1C1E}
+.btn-outline:hover{background:#1A1C1E;color:#fff}
+.btn-large{padding:16px 36px;font-size:16px;min-width:200px}
+.section-dark{background:#1A1C1E;color:#fff}
+.section-dark .section-subtitle{color:rgba(255,255,255,.7)}
+.section-grey{background:#F5F5F5}
+.section-orange-tint{background:#FFF7ED}
+.promo-bar{background:#1A1C1E;color:#fff;text-align:center;padding:10px 32px;font-size:14px;font-weight:600;position:sticky;top:0;z-index:200}
+.promo-bar span{color:#C2410C;font-weight:800}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 32px;max-width:800px;margin:0 auto;position:sticky;top:38px;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);z-index:199}
+.nav-logo{font-size:20px;font-weight:900}
+.nav-links{display:flex;gap:24px;align-items:center}
+.nav-links a{color:#1A1C1E;text-decoration:none;font-size:14px;font-weight:600}
+.nav-links a:hover{color:#C2410C}
+.nav-cta{background:#C2410C;color:#fff!important;padding:8px 20px;border-radius:6px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.hero{padding-top:64px;padding-bottom:80px}
+.hero .container{text-align:center}
+.hero-badge{display:inline-block;background:#FFF7ED;color:#C2410C;font-size:13px;font-weight:700;padding:6px 16px;border-radius:4px;border:1px solid #FDE8D8;margin-bottom:24px;letter-spacing:.04em}
+.hero h1{margin-bottom:20px}
+.hero h1 em{font-style:normal;color:#C2410C}
+.hero p{font-size:18px;color:#6B7280;max-width:560px;margin:0 auto 32px}
+.hero-ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:32px}
+.hero-trust{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;font-size:14px;color:#6B7280;font-weight:600}
+.audience-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:700px;margin:0 auto}
+.audience-card{background:#fff;border:1px solid #E5E5E5;border-radius:8px;padding:32px 28px}
+.audience-card:nth-child(3){grid-column:1/-1;border-radius:4px;border-left:4px solid #C2410C}
+.audience-card .icon{font-size:28px;margin-bottom:12px;display:block}
+.audience-card h4{margin-bottom:8px}
+.audience-card p{color:#6B7280;font-size:15px;line-height:1.65}
+.pain-card{padding:24px;border-left:3px solid #C2410C;margin-bottom:16px;background:#fff;border-radius:0 8px 8px 0}
+.pain-card h4{margin-bottom:6px}
+.pain-card p{color:#6B7280;font-size:15px}
+.aspiration-quote{background:#fff;border-radius:8px;padding:28px 32px;border:1px solid #E5E5E5;max-width:600px;margin:0 auto;font-size:17px;font-weight:600}
+.aspiration-quote .q{color:#6B7280}
+.aspiration-quote .highlight{color:#C2410C;font-weight:800}
+.packages-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:850px;margin:0 auto}
+.pkg-card{background:#fff;border:1px solid #E5E5E5;border-radius:8px;padding:36px 28px;display:flex;flex-direction:column;position:relative}
+.pkg-card.featured{border:2px solid #C2410C;border-radius:10px;box-shadow:0 4px 24px rgba(194,65,12,.1)}
+.pkg-card.featured::before{content:"PALING POPULAR";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#C2410C;color:#fff;font-size:11px;font-weight:800;padding:4px 16px;border-radius:4px;letter-spacing:.08em}
+.pkg-badge{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#C2410C;margin-bottom:8px}
+.pkg-name{font-size:22px;font-weight:800;margin-bottom:4px}
+.pkg-price{font-size:36px;font-weight:900;margin-bottom:4px}
+.pkg-target{font-size:13px;color:#6B7280;margin-bottom:20px;line-height:1.5}
+.pkg-features{list-style:none;flex:1;margin-bottom:24px}
+.pkg-features li{padding:8px 0;font-size:14px;border-bottom:1px solid #E5E5E5}
+.pkg-features li::before{content:"\2713 ";color:#16A34A;font-weight:800}
+.pkg-card .btn{margin-top:auto}
+.anchor-table-wrap{max-width:650px;margin:48px auto 0;background:#FFF7ED;border:1px solid #FDE8D8;border-radius:8px;padding:28px 32px}
+.anchor-table-wrap h4{margin-bottom:16px}
+.anchor-table{width:100%;border-collapse:collapse;font-size:15px}
+.anchor-table th,.anchor-table td{padding:12px 16px;text-align:left;border-bottom:1px solid #FDE8D8}
+.anchor-table th{font-weight:700;color:#6B7280;font-size:13px;text-transform:uppercase}
+.anchor-table td:last-child{font-weight:800;color:#C2410C}
+.testimonial-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:750px;margin:0 auto}
+.testimonial-card{background:#fff;border:1px solid #E5E5E5;border-radius:8px;padding:28px}
+.testimonial-card .stars{color:#D97706;font-size:16px;margin-bottom:8px}
+.testimonial-card blockquote{font-size:15px;line-height:1.65;margin-bottom:12px;font-style:italic}
+.testimonial-card .author{font-size:13px;color:#6B7280;font-weight:700}
+.faq-list{max-width:650px;margin:0 auto}
+.faq-item{border-bottom:1px solid #E5E5E5;padding:20px 0}
+.faq-q{font-weight:700;font-size:16px;margin-bottom:8px}
+.faq-a{font-size:15px;color:#6B7280;line-height:1.65}
+.guarantee-card{max-width:500px;margin:0 auto;text-align:center;background:#fff;border:2px solid #16A34A;border-radius:8px;padding:40px 32px}
+.guarantee-badge{display:inline-block;background:#16A34A;color:#fff;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;padding:6px 16px;border-radius:4px;margin-bottom:16px}
+.guarantee-card h3{margin-bottom:8px}
+.guarantee-card p{color:#6B7280;font-size:15px;margin-bottom:12px}
+.guarantee-card .note{font-size:13px;color:#16A34A;font-weight:600}
+.final-cta{background:#1A1C1E;color:#fff;text-align:center;padding:80px 0}
+.final-cta h2{margin-bottom:16px;font-size:clamp(26px,3.5vw,36px)}
+.final-cta p{color:rgba(255,255,255,.7);font-size:17px;margin-bottom:28px}
+.final-cta-trust{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:20px;font-size:13px;color:rgba(255,255,255,.6)}
+footer{text-align:center;padding:24px 32px;background:#2C2F33;color:rgba(255,255,255,.5);font-size:13px}
+.mobile-float{display:none;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #E5E5E5;padding:8px 12px;z-index:300;gap:10px}
+.mobile-float .btn{flex:1;min-width:0;padding:12px 16px;font-size:13px;min-height:44px}
+@media(max-width:768px){.container{padding:0 20px}section{padding:48px 0}.nav-links{display:none}nav{top:36px}.hero-ctas{flex-direction:column;align-items:stretch}.hero-ctas .btn{width:100%;min-width:0}.audience-grid{grid-template-columns:1fr}.packages-grid{grid-template-columns:1fr;max-width:400px}.pkg-card.featured{order:-1}.testimonial-grid{grid-template-columns:1fr}.anchor-table-wrap{margin:32px 0 0;padding:20px 16px}.anchor-table{font-size:13px}.anchor-table td,.anchor-table th{padding:8px 10px}.mobile-float{display:flex}body{padding-bottom:72px}.final-cta{padding:56px 0}.section-subtitle,.section-title{text-align:center}}
+</style>
+</head>
+<body>
+
+<div class="promo-bar">Intake Julai 2026 &middot; <span>20 slot Elite sahaja</span> &middot; Daftar sebelum penuh</div>
+
+<nav>
+<div class="nav-logo">Afifudeen</div>
+<div class="nav-links">
+<a href="#pakej">Pakej</a><a href="#testimoni">Testimoni</a><a href="#faq">FAQ</a>
+<a href="#pakej" class="nav-cta">Hubungi Kami</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="hero-badge">119K+ Followers &middot; Verified &middot; Intake Julai 2026</div>
+<h1>Kerja Excel 5 Jam.<br>Pelajar Kami Siap Dalam <em>5 Minit.</em></h1>
+<p>Ramai pekerja hanya guna 5-10% daripada keupayaan sebenar komputer mereka. Tugas berulang yang memakan masa, semuanya boleh diautomasikan. Laporan yang ambil berjam-jam boleh siap dalam minit.</p>
+<p style="font-size:16px">Bukan sebab susah. Sebab belum pernah diajar dengan cara yang betul.</p>
+<div class="hero-ctas">
+<a href="#pakej" class="btn btn-primary btn-large">Pilih Pakej Anda</a>
+<a href="#preview" class="btn btn-outline btn-large">Tengok Preview Dulu</a>
+</div>
+<div class="hero-trust"><span>119K+ Followers</span><span>Coaching Group</span><span>Lifetime Access</span></div>
+</div>
+</section>
+
+<section class="section-grey" id="untuk-siapa">
+<div class="container">
+<h2 class="section-title">Satu Skill. Tiga Peringkat. Semua Berbaloi.</h2>
+<p class="section-subtitle">Nilai skill Excel di setiap peringkat kerjaya anda</p>
+<div class="audience-grid">
+<div class="audience-card"><span class="icon">&#127891;</span><h4>Baru Memulakan Kerjaya</h4><p>Masuk temuduga dengan sesuatu yang orang lain tidak ada. Fresh grad lain bawa resume sahaja. Anda bawa kemahiran yang terus boleh digunakan.</p></div>
+<div class="audience-card"><span class="icon">&#128200;</span><h4>Mahu Naik Pangkat</h4><p>Sudah 2-3 tahun bekerja. Prestasi baik. Tapi kenaikan pangkat? Masih menunggu. Bila anda naikkan cara kerja, anda naikkan nilai anda.</p></div>
+<div class="audience-card"><span class="icon">&#9889;</span><h4>Profesional Yang Handle Data Besar</h4><p>Data dari 4-5 tempat, perlu digabung, dikemas, dihantar. Setiap minggu, ulang balik. Semua ini boleh dijalankan secara automatik. Kerja 3 jam selesai dalam 5 minit.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">Ini Yang Berlaku Bila Skill Tidak Dinaiktaraf</h2>
+<div class="pain-card"><h4>Setiap minggu, benda yang sama.</h4><p>Kumpul data, salin, tampal, format, hantar. Minggu depan, ulang semula. Kerja yang boleh dijalankan secara automatik. Cuma anda belum diajar caranya.</p></div>
+<div class="pain-card"><h4>Sudah bertahun bekerja. Naik pangkat? Rakan sekerja lain.</h4><p>Pengurus cakap: <strong>"Kami hargai usaha anda."</strong> Tapi bila tiba masa penilaian, nama anda tidak disebut. Pengurus tidak nilai kesungguhan. Dia nilai hasil.</p></div>
+<div class="pain-card"><h4>Dalam resume tertulis "mahir". Tapi bila ditanya...</h4><p><strong>"Boleh tunjuk contoh hasil kerja?"</strong> 8 daripada 10 majikan letak kemahiran komputer antara 3 kemahiran paling penting. Calon dengan portfolio dapat tawaran lebih tinggi.</p></div>
+<div class="aspiration-quote" style="margin-top:32px">
+<p class="q">Isnin, pukul 5 petang. Semua laporan sudah siap. Anda tutup laptop ikut waktu. Bos tanya, <span class="highlight">"Siapa buat laporan ni? Kemas."</span></p>
+<p class="q">Tiada lagi panik malam Ahad. Anda jadi <span class="highlight">"orang yang tahu"</span>. Ada masalah, semua cari anda. Naik pangkat? Sudah tentu.</p>
+</div>
+</div>
+</section>
+
+<section class="section-dark">
+<div class="container">
+<h2 class="section-title" style="color:#fff">Bukan Kursus Online Biasa</h2>
+<p class="section-subtitle">Ini tempat anda belajar dengan orang yang sudah buat, bukan sekadar mengajar teori.</p>
+<div class="audience-grid" style="margin-top:32px">
+<div class="audience-card" style="background:#2C2F33;border-color:rgba(255,255,255,.1);color:#fff"><h4 style="color:#fff">Afifudeen Sendiri Yang Bimbing</h4><p style="color:rgba(255,255,255,.7)">119K+ followers, berkongsi setiap hari secara aktif. Bukan video rakaman usang. Bukan chatbot automatik.</p></div>
+<div class="audience-card" style="background:#2C2F33;border-color:rgba(255,255,255,.1);color:#fff"><h4 style="color:#fff">Belajar Dalam Komuniti</h4><p style="color:rgba(255,255,255,.7)">Bukan bersendirian kemudian berputus asa. Group Telegram aktif. Tanya sahaja, Afifudeen jawab.</p></div>
+<div class="audience-card" style="background:#2C2F33;border-color:rgba(255,255,255,.1);color:#fff;border-left:4px solid #C2410C"><h4 style="color:#fff">Akses Seumur Hidup</h4><p style="color:rgba(255,255,255,.7)">Update, ciri baharu, template baru? Anda dapat semua. Sekali bayar, kekal milik anda.</p></div>
+</div>
+</div>
+</section>
+
+<section id="pakej">
+<div class="container">
+<h2 class="section-title">Pilih Tahap Anda</h2>
+<p class="section-subtitle">Dari sifar hingga mahir. Setiap tahap dibina atas apa yang sudah anda pelajari.</p>
+<div class="packages-grid">
+<div class="pkg-card"><div class="pkg-badge">Basic</div><div class="pkg-name">Asas Data Analytics</div><div class="pkg-price">RM19</div><div class="pkg-target">Pelajar, fresh grad, baru nak kenal Excel</div><ul class="pkg-features"><li>Kandungan Afifudeen disusun ikut topik</li><li>Dataset latihan</li><li>Group Telegram (baca)</li><li>Lifetime updates</li></ul><a href="#" class="btn btn-outline">Mula Dengan RM19</a></div>
+<div class="pkg-card featured"><div class="pkg-badge">Premium</div><div class="pkg-name">Self-Learning Platform</div><div class="pkg-price">RM97</div><div class="pkg-target">Staff office, nak naik level. Kerja lebih pantas, output lebih kemas.</div><ul class="pkg-features"><li>Semua kandungan Basic</li><li>Nota PDF lengkap</li><li>Video tutorial step-by-step</li><li>Template siap guna</li><li>Shortcut Windows + Mac</li><li>Akses platform premium</li><li>Lifetime updates</li></ul><a href="#" class="btn btn-primary">Pilih Premium - RM97</a></div>
+<div class="pkg-card"><div class="pkg-badge">Elite</div><div class="pkg-name">Excel Elite Community</div><div class="pkg-price">RM399</div><div class="pkg-target">Serius. Mahu bimbingan terus. Mahu transform kerjaya.</div><ul class="pkg-features"><li>Semua Basic + Premium</li><li>Live class 4x/bulan</li><li>Coaching group</li><li>Template and dataset eksklusif</li><li>Sesi 1-on-1</li><li>Sijil penyelesaian</li><li>Panduan portfolio kerjaya</li><li>Rakaman semua kelas</li><li>Priority support</li></ul><a href="#" class="btn btn-primary">Sertai Elite - RM399</a></div>
+</div>
+<div class="anchor-table-wrap">
+<h4>Perbandingan Harga Yang Perlu Anda Tahu</h4>
+<table class="anchor-table">
+<tr><th>Pilihan</th><th>Harga</th><th>Apa Yang Dapat</th></tr>
+<tr><td>Kursus HRDF 2 hari</td><td>RM1,900</td><td>Belajar sekali, tiada follow-up</td></tr>
+<tr><td>Kursus online Miss Excel</td><td>RM1,400</td><td>Video sahaja, tiada komuniti</td></tr>
+<tr><td><strong>Elite Afifudeen</strong></td><td><strong>RM399</strong></td><td><strong>Bimbingan + komuniti + akses seumur hidup</strong></td></tr>
+</table>
+<p style="margin-top:12px;font-size:14px;color:#6B7280">Anda jimat lebih dari RM1,000, dengan lebih banyak yang anda dapat.</p>
+</div>
+<p style="text-align:center;margin-top:24px;font-size:15px;color:#DC2626;font-weight:700">INTAKE JULAI 2026. 20 SLOT ELITE SAHAJA. Bila penuh, pendaftaran ditutup.</p>
+</div>
+</section>
+
+<section class="section-grey" id="testimoni">
+<div class="container">
+<h2 class="section-title">Apa Kata Pelajar Kami</h2>
+<div class="testimonial-grid">
+<div class="testimonial-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>"Dulu Jumaat balik malam sebab laporan manual. Lepas belajar, satu butang, pukul 5 sudah siap."</blockquote><div class="author">Azlan, 36, Pengurus Operasi</div></div>
+<div class="testimonial-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>"Temuduga, saya tunjuk portfolio. Terus dipanggil semula. Tawaran 20% lebih tinggi."</blockquote><div class="author">Fatin, 23, Fresh Grad</div></div>
+<div class="testimonial-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>"Mula dengan RM19. Seminggu kemudian upgrade. Coaching group yang buat beza besar."</blockquote><div class="author">Amin, 29, Eksekutif HR</div></div>
+<div class="testimonial-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>"15 tahun bekerja, ingat sudah tahu semua. Banyak perkara baru yang buka mata."</blockquote><div class="author">Norman, 45, Pengurus Kanan</div></div>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<div class="container">
+<h2 class="section-title">Soalan Lazim</h2>
+<div class="faq-list">
+<div class="faq-item"><div class="faq-q">Saya betul-betul tiada pengalaman. Boleh?</div><div class="faq-a">Pakej Basic RM19 direka khas untuk anda. Dari mana nak mula. Itu titik permulaan kami.</div></div>
+<div class="faq-item"><div class="faq-q">Saya sudah biasa guna. Mana pakej sesuai?</div><div class="faq-a">Terus ke Premium atau Elite, bergantung pada sama ada anda mahu bimbingan peribadi atau tidak.</div></div>
+<div class="faq-item"><div class="faq-q">Saya guna Mac. Boleh?</div><div class="faq-a">Boleh. Panduan shortcut disediakan untuk Windows dan Mac.</div></div>
+<div class="faq-item"><div class="faq-q">Boleh tanya masalah kerja sebenar?</div><div class="faq-a">Ya. Itulah fungsi utama coaching group. Hantar screenshot masalah anda, Afifudeen jawab.</div></div>
+<div class="faq-item"><div class="faq-q">Berapa lama sebelum nampak hasil?</div><div class="faq-a">Basic: minggu pertama. Premium: 2-3 minggu. Elite: 4-6 minggu dengan bimbingan terus.</div></div>
+<div class="faq-item"><div class="faq-q">Kenapa RM399? Mahal tidak?</div><div class="faq-a">Kursus 2 hari HRDF = RM1,900. Kursus online luar negara = ~RM1,400 (video sahaja). RM399 bersama Afifudeen = bimbingan aktif + komuniti + akses seumur hidup.</div></div>
+<div class="faq-item"><div class="faq-q">Kenapa tidak belajar dari YouTube sahaja?</div><div class="faq-a">YouTube ajar topik individu, tiada struktur. Anda tak tahu dari mana nak mula. Pakej ini susun perjalanan pembelajaran dari sifar hingga mahir. Plus coaching group -- tiada YouTuber yang jawab soalan spesifik anda dalam masa nyata.</div></div>
+<div class="faq-item"><div class="faq-q">Kalau tidak puas hati?</div><div class="faq-a">7 hari refund penuh, tanpa soal. Kami yakin dengan kandungan yang kami sediakan.</div></div>
+</div>
+</div>
+</section>
+
+<section class="section-orange-tint">
+<div class="container">
+<div class="guarantee-card">
+<div class="guarantee-badge">Jaminan Wang Balik 7 Hari</div>
+<h3>Kami Yakin. Anda Patut Yakin Juga.</h3>
+<p>Cuba 7 hari. Kalau tidak nampak nilai, minta balik wang anda, penuh, tanpa soalan.</p>
+<p class="note">Belum ada seorang pun yang minta.</p>
+</div>
+</div>
+</section>
+
+<section class="final-cta">
+<div class="container">
+<h2>Kerja Excel 5 Jam. Pelajar Kami Siap Dalam 5 Minit.</h2>
+<p>Ribuan pelajar sudah melalui perjalanan ini. Ini giliran anda.</p>
+<a href="#pakej" class="btn btn-primary btn-large" style="background:#fff;color:#1A1C1E">Pilih Pakej and Mula Hari Ini</a>
+<div class="final-cta-trust"><span>7 Hari Refund</span><span>119K+ Followers</span><span>Lifetime Access</span></div>
+</div>
+</section>
+
+<footer>2026 Afifudeen Excel Elite Community</footer>
+
+<div class="mobile-float">
+<a href="#pakej" class="btn btn-outline">Pilih Pakej</a>
+<a href="#" class="btn btn-primary">Hubungi Kami</a>
+</div>
+
+</body>
+</html>
